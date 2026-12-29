@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="490" viewBox="0 0 680 490">
+ <defs>
+  <pattern id="dust" width="169" height="139" patternUnits="userSpaceOnUse">
+   <path stroke="#fff4de" stroke-linecap="round" opacity=".48" d="M12 47h.3m77 64h.1M77 7h.5M136 88h.1M61 68h.2M157 20h.2M28 133h.4"/>
+   <circle cx="122" cy="36" r="1.2" fill="#d6caff" opacity=".6"/>
+  </pattern>
+  <path id="spark" fill="#f6daa9" d="M0-9Q.6-.5 6 0Q.6.6 0 9Q-.6.6-6 0Q-.6-.5 0-9"/>
+ </defs>
+ <rect width="100%" height="100%" fill="url(#dust)"/>
+ <use href="#spark" x="53" y="97"/><use href="#spark" x="593" y="360"/>
+ <use href="#spark" transform="translate(385 41) scale(.6)"/>
+ <use href="#spark" transform="translate(204 429) scale(.57)"/>
+</svg>
